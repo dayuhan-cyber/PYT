@@ -1,0 +1,12 @@
+# Python 暫存檔案
+__pycache__/
+*.pyc
+*.pyo
+
+# 作業系統相關檔案
+.DS_Store
+Thumbs.db
+
+# IDE/編輯器相關檔案
+.vscode/
+.idea/
